@@ -74,6 +74,8 @@ jobs:
                ### Preguntas abiertas
                (información que falta en el issue; escribe "Ninguna" si no falta nada)
 
+            `.triage/diagnosis.md` se publica tal cual como comentario del issue: escríbelo en Markdown de GitHub (GitHub Flavored Markdown), claro y legible. Usa encabezados, listas, bloques de código con su lenguaje y `código en línea` para archivos, funciones y valores. No envuelvas todo el documento en un bloque de código.
+
             No modifiques ningún archivo fuera de `.triage/`. No uses menciones con `@`.
           claude_args: |
             --max-turns 20
