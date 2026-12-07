@@ -11,8 +11,18 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
+  gap: 20px;
   min-height: 100vh;
   user-select: none;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: 12px;
+  padding-left: 12px; /* compensa el letter-spacing para centrar */
+  text-align: center;
 }
 
 .wrapper {
